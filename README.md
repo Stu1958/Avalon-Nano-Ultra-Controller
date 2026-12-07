@@ -160,7 +160,7 @@ For permanent 24/7 protection, enter your **license key**.
 
 ## 📦 Choose Your Option
 
-### 🧩 Option A: DIY License ($5 / £3.75)
+### 🧩 Option A: DIY License ($7 / 5.38)
 
 Perfect if you already own an ESP32-2432S028 (CYD).  
 
@@ -168,7 +168,7 @@ Perfect if you already own an ESP32-2432S028 (CYD).
 
 1. Flash firmware via Web Installer  
 2. Note **Device ID** from setup page  
-3. Pay **$5 USD / £3.75 GBP** via [PayPal](https://www.paypal.com/paypalme/stub1958/5USD)  
+3. Pay **$7 USD / £5.38 GBP** via [PayPal](https://www.paypal.com/paypalme/stub1958/7USD)  
 4. **Include Device ID in PayPal notes** — license emailed within 1 hour  
 
 ✅ Unlocks true 24/7 operation and set-and-forget ASIC protection.
