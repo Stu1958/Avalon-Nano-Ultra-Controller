@@ -3,7 +3,7 @@
 
 [![Free Trial](https://img.shields.io/badge/FREE_Trial-Flash_Now-blue?style=for-the-badge&logo=google-chrome)](https://stu1958.github.io/Avalon-Nano-Ultra-Controller/)
 [![eBay Shop](https://img.shields.io/badge/Pre--Built-eBay_(UK_Only)-orange?style=for-the-badge&logo=ebay)](https://www.ebay.co.uk/itm/206126149086)
-[![License](https://img.shields.io/badge/Full_License-$5_USD-green?style=for-the-badge)](https://www.paypal.com/paypalme/stub1958/10USD)
+[![License](https://img.shields.io/badge/Full_License-$10_USD-green?style=for-the-badge)](https://www.paypal.com/paypalme/stub1958/10USD)
 
 ## **No cloning required! Use the Free trial Web flasher link above or below!**
 <p align="left">
@@ -160,7 +160,7 @@ For permanent 24/7 protection, enter your **license key**.
 
 ## 📦 Choose Your Option
 
-### 🧩 Option A: DIY License ($7 / 5.38)
+### 🧩 Option A: DIY License ($10 / 7.70)
 
 Perfect if you already own an ESP32-2432S028 (CYD).  
 
